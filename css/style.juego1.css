@@ -1,0 +1,237 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Arial', sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+    background:linear-gradient(
+        180deg,
+        #6ec6ff 0%,
+        #87ceeb 40%,
+        #b3e5fc 100%
+    );
+}
+
+.cielo{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+    padding:20px;
+}
+
+h1{
+    color:#fff;
+    font-size:3rem;
+    text-shadow:3px 3px 6px rgba(0,0,0,.3);
+    margin-bottom:15px;
+}
+
+#nivelTitulo{
+    color:#0d47a1;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.instruccion{
+    font-size:1.2rem;
+    font-weight:bold;
+    color:#01579b;
+    margin-bottom:30px;
+}
+
+#contenedorEjercicios{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.operacion{
+    font-size:2rem;
+    font-weight:bold;
+    color:#1565c0;
+    margin-bottom:15px;
+}
+
+.zona{
+    width:120px;
+    height:80px;
+    margin:auto;
+    border:4px dashed #42a5f5;
+    border-radius:15px;
+    background:#e3f2fd;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#contenedorRespuestas{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+    margin-bottom:40px;
+}
+
+.respuesta{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#ffca28;
+    color:#333;
+    font-size:2rem;
+    font-weight:bold;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:grab;
+    user-select:none;
+    box-shadow:0 5px 10px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.respuesta:hover{
+    transform:scale(1.1);
+}
+
+button{
+    padding:15px 40px;
+    font-size:1.2rem;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    margin:10px;
+    color:white;
+    font-weight:bold;
+}
+
+#btnVerificar{
+    background:#43a047;
+}
+
+#btnVerificar:hover{
+    background:#2e7d32;
+}
+
+#btnSiguiente{
+    background:#8e24aa;
+}
+
+#btnSiguiente:hover{
+    background:#6a1b9a;
+}
+
+#mensaje{
+    margin-top:20px;
+    font-size:1.8rem;
+    font-weight:bold;
+    min-height:50px;
+}
+
+.nube{
+    position:fixed;
+    color:white;
+    opacity:.5;
+    animation:flotar 30s linear infinite;
+    z-index:-1;
+}
+
+.nube1{
+    top:10%;
+    left:-200px;
+    font-size:100px;
+}
+
+.nube2{
+    top:40%;
+    left:-300px;
+    font-size:140px;
+    animation-duration:40s;
+}
+
+.nube3{
+    top:70%;
+    left:-250px;
+    font-size:120px;
+    animation-duration:35s;
+}
+
+@keyframes flotar{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(150vw);
+    }
+
+}
+
+.correcto{
+    color:#2e7d32;
+}
+
+.error{
+    color:#c62828;
+}
+
+#btnReintentar{
+
+    background:#ef6c00;
+
+    color:white;
+
+    font-weight:bold;
+}
+
+#btnReintentar:hover{
+
+    background:#e65100;
+}
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        -45deg,
+        #6a11cb,
+        #2575fc,
+        #00c9ff,
+        #92fe9d
+    );
+
+    background-size:400% 400%;
+
+    animation:fondoAnimado 10s ease infinite;
+}
+
+@keyframes fondoAnimado{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}

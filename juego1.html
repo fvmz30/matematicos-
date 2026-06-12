@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Juego 1 - Reino de las Nubes</title>
+
+<link rel="stylesheet" href="css/style.juego1.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="cielo">
+
+    <h1>☁️ Reino de las Nubes ☁️</h1>
+
+    <h2 id="nivelTitulo">
+        Nivel 1
+    </h2>
+
+    <p class="instruccion">
+        Arrastra cada estrella al resultado correcto
+    </p>
+
+    <div id="contenedorEjercicios"></div>
+
+    <h2>⭐ Estrellas de Respuesta ⭐</h2>
+
+    <div id="contenedorRespuestas"></div>
+
+
+    <button id="btnSiguiente" style="display:none;">
+        🌈 Siguiente Nivel
+    </button>
+
+    <button id="btnReintentar" style="display:none;">
+        🔄 Intentar de nuevo
+    </button>
+
+    <div id="mensaje"></div>
+
+</div>
+
+<audio id="correcto" src="audio/correcto.mp3"></audio>
+<audio id="error" src="audio/error.mp3"></audio>
+
+<script src="js/juego1.js"></script>
+
+</body>
+</html>

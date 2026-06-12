@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenida</title>
+
+    <link rel="icon" href="img/favicon.jpg">
+
+    <link rel="stylesheet" href="css/styles.login.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 id="mensaje"></h1>
+
+    <img id="avatar" width="120">
+
+    <h2>🎮  SUMAS Y RESTAS 🎮</h2>
+
+    <button onclick="irJuego()">
+        VAMOS
+    </button>
+
+    <a href="bienvenida4.html" class="boton4basico">
+        4° Básico
+    </a> 
+
+</div>
+
+<script>
+
+    let nombre = localStorage.getItem("nombre");
+    let avatar = localStorage.getItem("avatar");
+
+    document.getElementById("mensaje").innerText =
+        "Bienvenido " + nombre + ", ¿estás listo para aprender?";
+
+    document.getElementById("avatar").src = avatar;
+
+    function irJuego(){
+
+        window.location.href = "aprendizaje.html";
+    }
+
+</script>
+
+</body>
+</html>

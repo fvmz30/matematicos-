@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <title>Aprendiendo Matemáticas</title>
+
+    <link rel="icon" href="img/favicon.jpg">
+
+    <link rel="stylesheet" href="css/style.aprender.css">
+</head>
+<body>
+
+<div class="container">
+
+    <img src="img/logo2.png" class="logo">
+
+    <h1>📚 Aprendamos Juntos 📚</h1>
+
+    <h3 id="contador"></h3>
+
+    <h2 id="operacion"></h2>
+
+    <!-- columnas -->
+    <div class="contenedor-operacion">
+
+        <div class="columna" id="grupo1"></div>
+
+        <div class="signo" id="signo"></div>
+
+        <div class="columna" id="grupo2"></div>
+
+    </div>
+
+    <!-- resultado -->
+    <div id="resultado"></div>
+
+    <!-- botones -->
+    <div class="botones">
+
+        <button onclick="anterior()">
+            ⬅ Anterior
+        </button>
+
+        <button id="btnSiguiente" onclick="siguiente()">
+            Siguiente ➡
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/script.aprender.js"></script>
+
+</body>
+</html>

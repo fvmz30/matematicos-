@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🌴 Selva Matemática - Restas</title>
+
+    <link rel="stylesheet" href="css/style.juego2.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Decoración -->
+
+    <div class="palmera palmera1">🌴</div>
+    <div class="palmera palmera2">🌴</div>
+    <div class="palmera palmera3">🌴</div>
+
+    <div class="liana liana1"></div>
+    <div class="liana liana2"></div>
+
+    <div class="contenedor">
+
+        <h1>🌴 Selva Matemática 🌴</h1>
+
+        <h2 id="nivelTitulo">
+            Nivel 1
+        </h2>
+
+        <p class="instruccion">
+            🍌 Arrastra cada banana al resultado correcto 🍌
+        </p>
+
+        <!-- Ejercicios -->
+
+        <div id="contenedorEjercicios">
+
+        </div>
+
+        <h2 class="tituloRespuestas">
+            🍌 Bananas de Respuesta 🍌
+        </h2>                                                                  
+    
+        <!-- Respuestas -->
+
+        <div id="contenedorRespuestas">
+
+        </div>
+
+        <!-- Botón oculto (ya no se usa porque la verificación es automática) -->
+
+        <button
+            id="btnVerificar"
+            style="display:none;">
+            🦜 Verificar Nivel
+        </button>
+
+        <!-- Aparece al completar correctamente el Nivel 1 -->
+
+        <button
+            id="btnSiguiente"
+            style="display:none;">
+            🌿 Avanzar al Nivel 2
+        </button>
+
+        <!-- Aparece cuando hay errores -->
+
+        <button
+            id="btnReintentar"
+            style="display:none;">
+            🔄 Intentar de nuevo
+        </button>
+
+        <!-- Mensajes -->
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <!-- Audios -->
+
+    <audio
+        id="correcto"
+        src="audio/correcto.mp3">
+    </audio>
+
+    <audio
+        id="error"
+        src="audio/error.mp3">
+    </audio>
+
+    <!-- JavaScript -->
+
+    <script src="js/juego2.js"></script>
+
+    <div class="luciernaga l1">✨</div>
+    <div class="luciernaga l2">✨</div>
+    <div class="luciernaga l3">✨</div>
+    <div class="luciernaga l4">✨</div>
+    
+</body>
+
+</html>

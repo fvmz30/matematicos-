@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🏆 Gran Desafío Matemático</title>
+
+    <link rel="stylesheet" href="css/style.juego6.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Decoración -->
+
+    <div class="trofeo trofeo1">🏆</div>
+    <div class="trofeo trofeo2">🏆</div>
+
+    <div class="estrella estrella1">⭐</div>
+    <div class="estrella estrella2">✨</div>
+    <div class="estrella estrella3">⭐</div>
+
+    <div class="contenedor">
+
+        <h1>🏆 Gran Desafío Matemático 🏆</h1>
+
+        <h2 id="nivelTitulo">
+            Nivel 1
+        </h2>
+
+        <p class="instruccion">
+            Resuelve los desafíos y arrastra la respuesta correcta
+        </p>
+
+        <div id="contenedorEjercicios">
+
+            <!-- JS genera ejercicios -->
+
+        </div>
+
+        <h2 class="tituloRespuestas">
+            🎯 Respuestas
+        </h2>
+
+        <div id="contenedorRespuestas">
+
+            <!-- JS genera respuestas -->
+
+        </div>
+
+        <button id="btnVerificar">
+            ✅ Verificar
+        </button>
+
+        <button id="btnSiguiente" style="display:none;">
+            🚀 Nivel 2
+        </button>
+
+        <button
+        id="btnReintentar"
+        style="display:none;">
+        🔄 Intentar de nuevo
+        </button>
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <!-- Audios -->
+
+    <audio id="correcto" src="audio/correcto.mp3"></audio>
+
+    <audio id="error" src="audio/error.mp3"></audio>
+
+    <script src="js/juego6.js"></script>
+
+</body>
+
+</html>
+<div class="barra">
+
+    <div class="progreso"></div>
+
+</div>

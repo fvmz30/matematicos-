@@ -1,0 +1,337 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    min-height:100vh;
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        -45deg,
+        #6a11cb,
+        #2575fc,
+        #00c9ff,
+        #92fe9d
+    );
+
+    background-size:400% 400%;
+
+    animation:fondoAnimado 10s ease infinite;
+}
+
+@keyframes fondoAnimado{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:95%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    text-align:center;
+    position:relative;
+    z-index:10;
+}
+
+/* TITULOS */
+
+h1{
+    color:white;
+    font-size:3rem;
+    margin-top:20px;
+    text-shadow:0 0 15px gold;
+}
+
+#nivelTitulo{
+    color:#fff176;
+    margin-top:15px;
+    font-size:2rem;
+}
+
+.instruccion{
+    margin-top:10px;
+    color:white;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+/* EJERCICIOS */
+
+#contenedorEjercicios{
+    margin-top:35px;
+
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:20px;
+}
+
+.tarjeta{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.3);
+}
+
+.operacion{
+
+    font-size:2rem;
+    font-weight:bold;
+
+    color:#1565c0;
+
+    margin-bottom:15px;
+}
+
+.zona{
+
+    width:120px;
+    height:80px;
+
+    margin:auto;
+
+    border:4px dashed #1976d2;
+
+    border-radius:15px;
+
+    background:#e3f2fd;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* RESPUESTAS */
+
+.tituloRespuestas{
+    margin-top:40px;
+    color:white;
+}
+
+#contenedorRespuestas{
+
+    margin-top:20px;
+
+    display:flex;
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.respuesta{
+
+    width:95px;
+    height:95px;
+
+    border-radius:50%;
+
+    background:gold;
+
+    color:#333;
+
+    font-size:1.8rem;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:grab;
+
+    user-select:none;
+
+    box-shadow:
+    0 0 15px rgba(255,215,0,.7);
+
+    transition:.3s;
+}
+
+.respuesta:hover{
+    transform:
+    scale(1.1)
+    rotate(10deg);
+}
+
+/* BOTONES */
+
+button{
+
+    margin-top:25px;
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:15px;
+
+    color:white;
+
+    font-size:1.1rem;
+
+    font-weight:bold;
+
+    cursor:pointer;
+}
+
+#btnVerificar{
+    background:#2e7d32;
+}
+
+#btnVerificar:hover{
+    background:#1b5e20;
+}
+
+#btnSiguiente{
+    background:#8e24aa;
+}
+
+#btnSiguiente:hover{
+    background:#6a1b9a;
+}
+
+/* MENSAJE */
+
+#mensaje{
+
+    margin-top:20px;
+
+    font-size:1.8rem;
+
+    font-weight:bold;
+
+    min-height:60px;
+}
+
+.correcto{
+    color:#fff176;
+}
+
+.error{
+    color:#ffccbc;
+}
+
+/* DECORACIÓN */
+
+.trofeo{
+    position:fixed;
+    font-size:100px;
+    opacity:.25;
+    z-index:1;
+}
+
+.trofeo1{
+    left:20px;
+    bottom:20px;
+}
+
+.trofeo2{
+    right:20px;
+    bottom:20px;
+}
+
+.estrella{
+    position:fixed;
+    color:white;
+    animation:brillar 2s infinite;
+}
+
+.estrella1{
+    top:10%;
+    left:15%;
+}
+
+.estrella2{
+    top:20%;
+    right:20%;
+}
+
+.estrella3{
+    top:70%;
+    left:80%;
+}
+
+@keyframes brillar{
+
+    0%{
+        opacity:.3;
+        transform:scale(1);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.4);
+    }
+
+    100%{
+        opacity:.3;
+        transform:scale(1);
+    }
+}
+.barra{
+
+    width:80%;
+
+    height:25px;
+
+    margin:20px auto;
+
+    background:white;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progreso{
+
+    width:50%;
+
+    height:100%;
+
+    background:linear-gradient(
+        to right,
+        #00e676,
+        #76ff03
+    );
+
+    animation:progreso 2s infinite alternate;
+
+}
+
+@keyframes progreso{
+
+    from{
+        width:45%;
+    }
+
+    to{
+        width:55%;
+    }
+
+}

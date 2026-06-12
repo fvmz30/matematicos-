@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Matemática Aventura</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#4facfe,#00f2fe);
+        }
+
+        .contenedor{
+            text-align:center;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 0 20px rgba(0,0,0,.2);
+        }
+
+        h1{
+            color:#2196f3;
+            margin-bottom:20px;
+        }
+
+        button{
+            padding:15px 40px;
+            font-size:22px;
+            border:none;
+            border-radius:10px;
+            background:#2196f3;
+            color:white;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#0b7dda;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contenedor">
+    <h1>🎮 Matemática Aventura</h1>
+
+    <button onclick="iniciar()">
+        Comenzar
+    </button>
+</div>
+
+<script>
+function iniciar(){
+    localStorage.setItem("puntaje",0);
+    window.location.href="juego1.html";
+}
+</script>
+
+</body>
+</html>

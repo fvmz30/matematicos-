@@ -1,0 +1,113 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    height:100vh;
+    overflow:hidden;
+}
+
+.fondo{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(-45deg,#4facfe,#00f2fe,#43e97b,#38f9d7);
+    background-size: 400% 400%;
+    animation: fondo 10s ease infinite;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    animation: aparecer 1s ease;
+}
+
+@keyframes aparecer{
+    from{
+        transform:scale(0.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+h1{
+    color:#2e7d32;
+    font-size:2.2rem;
+}
+
+p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#555;
+}
+
+button{
+    margin-top:25px;
+    padding:15px 30px;
+    border:none;
+    border-radius:15px;
+    background:#ff9800;
+    color:white;
+    font-size:1.2rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e65100;
+    transform:scale(1.05);
+}
+.boton4basico{
+    padding: 18px 45px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+    color: white;
+
+    background: linear-gradient(45deg, #ff9800, #ff5722, #ffc107);
+
+    background-size: 300% 300%;
+    animation: brillo 4s ease infinite;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    transition: all 0.3s ease;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.boton4basico:hover{
+    transform: scale(1.1) rotate(-1deg);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.boton4basico:active{
+    transform: scale(0.95);
+}
+
+@keyframes brillo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}

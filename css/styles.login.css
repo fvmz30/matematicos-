@@ -1,0 +1,82 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.logo {
+    width: 150px;
+}
+
+input {
+    padding: 10px;
+    width: 80%;
+    margin: 10px;
+}
+
+.avatars img {
+    width: 60px;
+    margin: 5px;
+    cursor: pointer;
+    border: 3px solid transparent;
+    border-radius: 10px;
+}
+
+.avatars img.selected {
+    border: 3px solid green;
+}
+
+button {
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* efecto serpentinas */
+.confetti {
+    position: fixed;
+    width: 10px;
+    height: 10px;
+    background: red;
+    animation: fall 2s linear infinite;
+}
+
+@keyframes fall {
+    from { transform: translateY(-100px); }
+    to { transform: translateY(500px); }
+}
+.boton4basico{
+    padding: 18px 45px;
+    font-size: 1.4rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+
+    color: white;
+
+    background: linear-gradient(45deg, #ff9800, #ff5722, #ffc107);
+
+    background-size: 300% 300%;
+    animation: brillo 4s ease infinite;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    transition: all 0.3s ease;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+

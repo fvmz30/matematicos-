@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>🚀 Planeta Multiplicador</title>
+
+    <link rel="stylesheet" href="css/style.juego3.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Estrellas decorativas -->
+
+    <div class="estrella estrella1">⭐</div>
+    <div class="estrella estrella2">✨</div>
+    <div class="estrella estrella3">⭐</div>
+    <div class="estrella estrella4">✨</div>
+
+    <div class="contenedor">
+
+        <h1>🚀 Planeta Multiplicador 🚀</h1>
+
+        <h2 id="nivelTitulo">
+            Nivel 1
+        </h2>
+
+        <p class="instruccion">
+            ☄️ Arrastra cada meteorito al resultado correcto ☄️
+        </p>
+
+        <!-- Ejercicios -->
+
+        <div id="contenedorEjercicios">
+
+        </div>
+
+        <!-- Respuestas -->
+
+        <h2 class="tituloRespuestas">
+            ☄️ Meteoritos de Respuesta ☄️
+        </h2>
+
+        <div id="contenedorRespuestas">
+
+        </div>
+
+        <!-- Oculto porque ahora la verificación es automática -->
+
+        <button
+            id="btnVerificar"
+            style="display:none;">
+            🚀 Verificar Nivel
+        </button>
+
+        <!-- Aparece al completar correctamente el Nivel 1 -->
+
+        <button
+            id="btnSiguiente"
+            style="display:none;">
+            🪐 Avanzar al Nivel 2
+        </button>
+
+        <!-- Aparece cuando existen errores -->
+
+        <button
+            id="btnReintentar"
+            style="display:none;">
+            🔄 Intentar de nuevo
+        </button>
+
+        <!-- Mensajes -->
+
+        <div id="mensaje"></div>
+
+    </div>
+
+    <!-- Audios -->
+
+    <audio
+        id="correcto"
+        src="audio/correcto.mp3">
+    </audio>
+
+    <audio
+        id="error"
+        src="audio/error.mp3">
+    </audio>
+
+    <!-- JavaScript -->
+
+    <script src="js/juego3.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>🏰 Castillo de las Divisiones</title>
+
+<link rel="stylesheet" href="css/style.juego4.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+</head>
+
+<body>
+
+<div class="castillo">🏰</div>
+<div class="dragon">🐲</div>
+
+<div class="contenedor">
+
+    <h1>🏰 Castillo de las Divisiones 🏰</h1>
+
+    <h2 id="nivelTitulo">
+        Nivel 1
+    </h2>
+
+    <p class="instruccion">
+        🛡️ Arrastra cada escudo al resultado correcto
+    </p>
+
+    <div id="contenedorEjercicios"></div>
+
+    <h2 class="tituloRespuestas">
+        🛡️ Escudos de Respuesta
+    </h2>
+
+    <div id="contenedorRespuestas"></div>
+
+    <button
+        id="btnVerificar"
+        style="display:none;">
+        ⚔️ Verificar Nivel
+    </button>
+
+    <button
+        id="btnSiguiente"
+        style="display:none;">
+        👑 Avanzar al Nivel 2
+    </button>
+
+    <button
+        id="btnReintentar"
+        style="display:none;">
+        🔄 Intentar de nuevo
+    </button>
+
+    <div id="mensaje"></div>
+
+</div>
+
+<audio id="correcto" src="audio/correcto.mp3"></audio>
+<audio id="error" src="audio/error.mp3"></audio>
+
+<script src="js/juego4.js"></script>
+
+</body>
+</html>
